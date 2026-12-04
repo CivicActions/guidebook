@@ -10,7 +10,7 @@ Drupal is a CivicActions engineering-focused [practice areas](../../../practice-
 
 !!! note "Shifting to One Engineering Call"
 
-    Instead of a monthly call, we are using the [one engineering calls](../engineer-calls.md) to cover Drupal practice area topics. We might still organize an ad-hoc practice area call using the below format.
+    Instead of a monthly call, we are using the [one engineering calls](../engineering-calls.md) to cover Drupal practice area topics. We might still organize an ad-hoc practice area call using the below format.
 
 To be invited to the monthly call, please post a message in the Slack channel and one of your colleagues will add you. You can also find the call on our CivicActions (Primary) calendar.
 
