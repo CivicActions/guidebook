@@ -618,22 +618,22 @@ wcwidth = ">=0.2.13"
 
 [[package]]
 name = "mdformat-mkdocs"
-version = "5.3.0"
+version = "6.0.2"
 description = "An mdformat plugin for mkdocs and Material for MkDocs"
 optional = false
 python-versions = ">=3.10.0"
 groups = ["main"]
 files = [
-    {file = "mdformat_mkdocs-5.3.0-py3-none-any.whl", hash = "sha256:46938724df5892f517130a42d5652276f9a40e80ad0bae4a2af6bde71b53f861"},
-    {file = "mdformat_mkdocs-5.3.0.tar.gz", hash = "sha256:9ae35940cfc1d350c41dda717963c90c669937fbbe3be32412a2b975e4bf891d"},
+    {file = "mdformat_mkdocs-6.0.2-py3-none-any.whl", hash = "sha256:ebd4b16fa3edf73507b2f2fa7ff8f20c3ef439db597591948439511ebdfda6ba"},
+    {file = "mdformat_mkdocs-6.0.2.tar.gz", hash = "sha256:3714f215d6fe4051a93b1d3cdfc6463ca4d05cfa52688c6d39a864b96d6a6726"},
 ]
 
 [package.dependencies]
 mdformat = ">=1.0.0"
 mdformat-beautysh = {version = ">=1.0.0", optional = true, markers = "extra == \"recommended\""}
 mdformat-config = {version = ">=0.2.1", optional = true, markers = "extra == \"recommended\""}
-mdformat-footnote = {version = ">=0.1.3", optional = true, markers = "extra == \"recommended\""}
-mdformat-front-matters = {version = ">=2.0.0", optional = true, markers = "extra == \"recommended\""}
+mdformat-footnote = ">=0.1.3"
+mdformat-front-matters = ">=2.0.0"
 mdformat-gfm = ">=1.0.0"
 mdformat-ruff = {version = ">=0.1.3", optional = true, markers = "extra == \"recommended\""}
 mdformat-simple-breaks = {version = ">=0.1.0", optional = true, markers = "extra == \"recommended\""}
@@ -644,8 +644,8 @@ more-itertools = ">=11.1.0"
 setuptools = {version = "*", optional = true, markers = "extra == \"recommended\""}
 
 [package.extras]
-recommended = ["mdformat-beautysh (>=1.0.0)", "mdformat-config (>=0.2.1)", "mdformat-footnote (>=0.1.3)", "mdformat-front-matters (>=2.0.0)", "mdformat-gfm (>=1.0.0)", "mdformat-ruff (>=0.1.3)", "mdformat-simple-breaks (>=0.1.0)", "mdformat-web (>=0.2.0)", "mdformat-wikilink (>=0.3.0)", "setuptools"]
-recommended-mdsf = ["mdformat-footnote (>=0.1.3)", "mdformat-front-matters (>=2.0.0)", "mdformat-gfm (>=1.0.0)", "mdformat-hooks (>=0.1.0)", "mdformat-simple-breaks (>=0.1.0)", "mdformat-wikilink (>=0.3.0)"]
+recommended = ["mdformat-beautysh (>=1.0.0)", "mdformat-config (>=0.2.1)", "mdformat-ruff (>=0.1.3)", "mdformat-simple-breaks (>=0.1.0)", "mdformat-web (>=0.2.0)", "mdformat-wikilink (>=0.3.0)", "setuptools"]
+recommended-mdsf = ["mdformat-hooks (>=0.1.0)", "mdformat-simple-breaks (>=0.1.0)", "mdformat-wikilink (>=0.3.0)"]
 test = ["beartype (>=0.22.9)", "hypothesis (>=6.100.0)", "pytest (>=9.1.1)", "pytest-beartype (>=0.2.0)", "pytest-cov (>=7.1.0)", "pytest-timeout (>=2.4.0)", "syrupy (>=5.5.3)"]
 
 [[package]]
@@ -1468,4 +1468,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "af453f6d50479c8deb56d0afca4307b6132e88ae0657fe9d8b19a889defbc71f"
+content-hash = "fb23ea841b0544eb07ae9136132425629fd6b4c5d834d596d00233c9df608253"
