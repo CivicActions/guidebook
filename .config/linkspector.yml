@@ -10,6 +10,7 @@ ignorePatterns:
   - pattern: "^https://identity.trinet.com/.*"
   - pattern: "^https://civicactions.slack.com"
   - pattern: "^https://civicactions.slack.com/.*"
+  - pattern: "^https://www.screamingfrog.co.uk/.*"
   # NOTE: Unreliable sites below
   - pattern: "^https://linux.die.net/.*"
   - pattern: "^https://www.congress.gov/.*"
