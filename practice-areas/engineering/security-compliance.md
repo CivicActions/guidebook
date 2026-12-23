@@ -78,15 +78,15 @@ We make use of the MacOS secure enclave so that secrets are not available in pla
 
 - For SSH key server access and [commit signing](./git.md#commit-signing), use [Secretive](https://civicactions.atlassian.net/wiki/external/NTk1NjkyMjkyN2ZmNGVlZmEzMzAzNGNjNTMwNjNkNzY). If a server or service strictly requires an RSA key as some cloud providers do, follow these steps (replacing `PROVIDERNAME` with the Provider's name):
 
-   1. Generate a strong, password-protected and clearly named RSA key: <BR />
-      `ssh-keygen -b 4096 -t rsa -f ~/.ssh/id_rsa_PROVIDERNAME`
-   2. Add your new RSA Public Key (`~/.ssh/id_rsa_PROVIDERNAME.pub`) to the Provider's Cloud per their instructions.
-   3. Map the key in your SSH config file with something like:
-      ```
-      Host *.PROVIDERNAME-sites.com *.hosting.PROVIDERNAME.com
-          IdentityFile ~/.ssh/id_rsa_PROVIDERNAME
-          IdentitiesOnly yes
-      ```
+    1. Generate a strong, password-protected and clearly named RSA key: <BR />
+        `ssh-keygen -b 4096 -t rsa -f ~/.ssh/id_rsa_PROVIDERNAME`
+    1. Add your new RSA Public Key (`~/.ssh/id_rsa_PROVIDERNAME.pub`) to the Provider's Cloud per their instructions.
+    1. Map the key in your SSH config file with something like:
+        ```bash
+        Host *.PROVIDERNAME-sites.com *.hosting.PROVIDERNAME.com
+            IdentityFile ~/.ssh/id_rsa_PROVIDERNAME
+            IdentitiesOnly yes
+        ```
 
 If you suspect a secret such as a private key file (or its passphrase) has been compromised, [report the incident](../../common-practices-tools/security/incidents.md#reporting-an-incident) immediately.
 
